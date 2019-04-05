@@ -1,4 +1,4 @@
-This page is meant to describe and assist in debugging different errors which you might run into. 
+### This page is meant to describe and assist in debugging different errors which you might run into. 
 
 Error:
 ```
